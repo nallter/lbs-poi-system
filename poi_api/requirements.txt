@@ -1,0 +1,12 @@
+flask
+flask-caching
+flask-limiter
+flask-restful
+flask-sqlalchemy
+flask-migrate
+flask-jwt-extended==4.6.0
+PyJWT==2.8.0
+python-dotenv
+psycopg2-binary  # 如果用PostgreSQL
+flask-cors
+geographiclib  # 地理计算
